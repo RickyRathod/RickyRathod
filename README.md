@@ -2,10 +2,13 @@
 
 # Hi, I'm Ricky 👋
 
-Computer Engineering student (Software Specialization) at **Toronto Metropolitan University**, focused on **embedded systems and firmware**: bring-up, drivers, and the layer where software meets hardware.
+Computer Engineering student at **TMU**, former **Embedded Software Developer Co-op @L3 Harris Technologies - Wescam**.
 
-- 🔧 Co-op experience in embedded software: gimbal firmware, sensor drivers, and board bring-up on Xilinx Zynq UltraScale+
-- 🎯 Currently building **SoundMap**, a 4-microphone ESP32-S3 sound localization device (capstone)
+- 🔧 Co-op experience in embedded systems: gimbal pointing and stabilization software, sensor drivers, and board bring-up on Xilinx Zynq UltraScale+
+
+Currently Working On:
+- **Off-Grid Mesh Communicator**, an ESP32-P4 handheld with offline maps and an encrypted multi-hop LoRa mesh for texts, voice and friend tracking
+- **SoundMap**, a 4-microphone ESP32-S3 sound localization device (capstone)
 - 📫 ricky1rathod@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/ricky-rathod-21a183288/)
 
