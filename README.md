@@ -1,33 +1,33 @@
 ![Lull@ waneella](https://user-images.githubusercontent.com/123428369/221057193-582ef11e-41b1-416f-8b29-63113e53f7f0.gif)
 
-# 📖 Hi! I'm Ricky,
-* 🌱 I’m currently working on hardware + software related projects
-* 💬 Ask me about my University experiences, Frontend Development, or my projects!
-* 📞 Contact me: rickyrathod3425@gmail.com
-* 🎓 Currently Studying Bachelors of Computer Engineering with Software Specialization at Toronto Metropolitan University
+# Hi, I'm Ricky 👋
 
-</div>
-  <h2 align="center">💻 Technologies and Languages:</h2>
-  <p align="center"> 
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,c,java,python,git,github,vscode,ps,discord,matlab">
-  </p>
-  <h2 align="center">GitHub Stats:</h3>
-<div align="center">
-<p> <img src="https://komarev.com/ghpvc/?username=RickyRathod&style=for-the-badge&color=0a2647"> </p>
+Computer Engineering student (Software Specialization) at **Toronto Metropolitan University**, focused on **embedded systems and firmware**: bring-up, drivers, and the layer where software meets hardware.
 
-<!--
-**RickyRathod/RickyRathod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔧 Co-op experience in embedded software: gimbal firmware, sensor drivers, and board bring-up on Xilinx Zynq UltraScale+
+- 🎯 Currently building **SoundMap**, a 4-microphone ESP32-S3 sound localization device (capstone)
+- 📫 ricky1rathod@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/ricky-rathod-21a183288/)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=RickyRathod&count_private=true&show_icons=true&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RickyRathod&langs_count=8&count_private=true&show_icons=true&theme=tokyonight&layout=compact&lang_count=10)](https://github.com/anuraghazra/github-readme-stats)
+### Languages & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,linux,bash,raspberrypi,arduino,cmake,git,vscode,matlab&theme=dark" />
+</p>
+
+**Hardware & Tools:** 
+- Xilinx Zynq UltraScale+ · AMD Vitis · PetaLinux · VHDL · NXP Kinetis (K24/K60/K64) · SEGGER J-Link · JTAG/SWD · I²C · UART
+
+---
+
+### Selected Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **Off-Grid Mesh Communicator** *(in progress)* | Handheld device for the backcountry with no cell or satellite service. It has offline maps with tap-to-route navigation, and an encrypted multi-hop LoRa mesh for texts, push-to-talk voice and live friend tracking | ESP32-P4, C, ESP-IDF, LVGL, LoRa (SX1262), GPS, C, Python |
+| **2-DOF Gimbal Control System** | Firmware rewrite and I²C controller–peripheral link between a Pi 5 and RP2040 servo controller | C, Python, Raspberry Pi 5, RP2040 |
+| **SoundMap** | Wired 4-mic array that locates sounds and plots them on a room map | ESP32-S3, C, Python |
+
+<!-- Link project names to their repos once public, e.g. [**SoundMap**](https://github.com/RickyRathod/soundmap) -->
