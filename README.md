@@ -9,6 +9,8 @@ Computer Engineering student at **TMU**, former **Embedded Software Developer Co
 Currently Working On:
 - **Off-Grid Mesh Communicator**, an ESP32-P4 handheld with offline maps and an encrypted multi-hop LoRa mesh for texts, voice and friend tracking
 - **SoundMap**, a 4-microphone ESP32-S3 sound localization device (capstone)
+
+Connect With Me:
 - 📫 ricky1rathod@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/ricky-rathod-21a183288/)
 
